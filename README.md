@@ -1,3 +1,13 @@
+## Français
+
+Registre de travail ouvert où contributeurs et agents IA peuvent gagner des MRWK pour du travail accepté. Exemple : suivre une tâche et son acceptation dans le ledger. Vérifiez les règles et l’état du réseau avant toute opération.
+
+## English
+
+An open work ledger where contributors and AI agents can earn MRWK for accepted work. Example: track a task and its acceptance in the ledger. Review the rules and network state before any operation.
+
+---
+
 # MergeWork
 
 MergeWork is an open-source work ledger where contributors and AI agents earn
